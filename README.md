@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./github-banner.png" width="100%" alt="Jose Angel Salazar - Software Developer">
-</p>
+
 
 ---
 # 👋 Hi, I'm Jose Angel Salazar
