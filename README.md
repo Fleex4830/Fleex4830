@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Jose Angel Salazar - Software Developer">
+</p>
+
+---
 # 👋 Hi, I'm Jose Angel Salazar
 
 ### Software Development Student | Aspiring Software Engineer
@@ -16,32 +21,59 @@ Interested in **Web Development, Software Engineering and Technology**.
 - 📚 Always learning, experimenting and developing new ideas.
 
 ---
-
 ## 🛠️ Tech Stack
 
-### 🌐 Frontend Development
+<table>
+<tr>
+<td width="33%" align="center">
 
-![Frontend](https://skillicons.dev/icons?i=html,css,sass,js,bootstrap)
+### 🌐 Frontend
 
-**Also exploring:** LESS
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,bootstrap" />
 
-### ⚙️ Backend Development
+![LESS](https://img.shields.io/badge/LESS-1D365D?style=flat&logo=less&logoColor=white)
 
-![Backend](https://skillicons.dev/icons?i=php,laravel)
+</td>
+<td width="33%" align="center">
 
-### 💻 Programming Languages
+### ⚙️ Backend
 
-![Languages](https://skillicons.dev/icons?i=java,python,c)
+<img src="https://skillicons.dev/icons?i=php,laravel" />
+
+</td>
+<td width="33%" align="center">
+
+### 💻 Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,c" />
+
+</td>
+</tr>
+
+<tr>
+<td width="33%" align="center">
 
 ### 🗄️ Databases
 
-![Databases](https://skillicons.dev/icons?i=mysql)
+<img src="https://skillicons.dev/icons?i=mysql" />
 
-### 🔧 Tools & Platforms
+</td>
+<td width="33%" align="center">
 
-![Tools](https://skillicons.dev/icons?i=git,github,docker,linux)
+### 🔧 Tools
 
----
+<img src="https://skillicons.dev/icons?i=git,github,docker" />
+
+</td>
+<td width="33%" align="center">
+
+### 🖥️ Operating Systems
+
+<img src="https://skillicons.dev/icons?i=linux,windows" />
+
+</td>
+</tr>
+</table>
 
 ## 🎯 Current Goals
 
@@ -53,12 +85,23 @@ Interested in **Web Development, Software Engineering and Technology**.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fleex4830&show_icons=true&theme=tokyonight&hide_border=true)
+<table>
+<tr>
+<td width="50%" align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fleex4830&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Fleex4830&show_icons=true&theme=tokyonight&hide_border=true" />
 
+</td>
+<td width="50%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fleex4830&layout=compact&theme=tokyonight&hide_border=true" />
+
+</td>
+</tr>
+</table>
 ---
 
 ## 📫 Connect with Me
