@@ -1,61 +1,49 @@
-\<h1 align="center">Hi, I'm Jose! 👋\</h1>
+# 👋 Hi, I'm Jose Angel Salazar
 
-\<h3 align="center">
-&#x20; Software Development Student | Aspiring Software Engineer
-\</h3>
+### Software Development Student | Aspiring Software Engineer
 
-\<p align="center">
-&#x20; Passionate about Web Development, Software Engineering and Technology.
-\</p>
+Interested in **Web Development, Software Engineering and Technology**.
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 Software Development student currently studying Web Application Development.
+- 🎓 Software Development student currently studying Web Application Development (DAW).
 - 💻 Interested in Web Development and Software Engineering.
 - 🌱 Currently expanding my knowledge in PHP, JavaScript and Laravel.
-- 🗄️ Learning about databases, backend development and software architecture.
+- 🗄️ Exploring backend development, databases and software architecture.
 - 🚀 Building personal projects to improve my programming skills.
 - 📚 Always learning, experimenting and developing new ideas.
 
 ---
 
-### 💻 Tech Stack
+## 🛠️ Tech Stack
 
-**Frontend Development**
+### 🌐 Frontend Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,sass,js,bootstrap](https://skillicons.dev/icons?i=html,css,sass,js,bootstrap)" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=html,css,sass,js,bootstrap)
 
-**Backend Development**
+**Also exploring:** LESS
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel](https://skillicons.dev/icons?i=php,laravel)" />
-\</p>
+### ⚙️ Backend Development
 
-**Programming Languages**
+![Backend](https://skillicons.dev/icons?i=php,laravel)
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c](https://skillicons.dev/icons?i=java,python,c)" />
-\</p>
+### 💻 Programming Languages
 
-**Databases**
+![Languages](https://skillicons.dev/icons?i=java,python,c)
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
-\</p>
+### 🗄️ Databases
 
-**Tools & Platforms**
+![Databases](https://skillicons.dev/icons?i=mysql)
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux](https://skillicons.dev/icons?i=git,github,docker,linux)" />
-\</p>
+### 🔧 Tools & Platforms
+
+![Tools](https://skillicons.dev/icons?i=git,github,docker,linux)
 
 ---
 
-### 🎯 Current Goals
+## 🎯 Current Goals
 
 - Strengthen my programming fundamentals and problem-solving skills.
 - Improve my backend development knowledge.
@@ -65,21 +53,20 @@
 
 ---
 
-### 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Fleex4830&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Fleex4830\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Fleex4830&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Fleex4830\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fleex4830&show_icons=true&theme=tokyonight&hide_border=true)
 
----
-
-### 📫 Connect with Me
-
-\<p align="center">   \<a href="[https://github.com/Fleex4830](https://github.com/Fleex4830)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fleex4830&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Always learning, always building."\</i>
-\</p>
+## 📫 Connect with Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fleex4830)
+
+---
+
+<p align="center">
+  <i>"Always learning, always building."</i>
+</p>
